@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="STR Blox Fruits">
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#231046"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="14" fill="none" stroke="#8b5cf6" stroke-opacity=".35" stroke-width="1.2"/>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="none" stroke="#f6c453" stroke-width="2.6"/>
+  <g stroke="#f6c453" stroke-width="4.4" stroke-linecap="round">
+    <path d="M18.5 45.5 45.5 18.5"/>
+    <path d="M45.5 45.5 18.5 18.5"/>
+  </g>
+  <g fill="#f6c453">
+    <circle cx="17" cy="47" r="3.1"/><circle cx="21" cy="43" r="3.1"/>
+    <circle cx="47" cy="47" r="3.1"/><circle cx="43" cy="43" r="3.1"/>
+  </g>
+  <path d="M32 13.5c-9.2 0-15.8 6.4-15.8 14.9 0 4.5 1.9 8 4.9 10.3v5.9c0 1.9 1.5 3.3 3.5 3.3h14.8c2 0 3.5-1.4 3.5-3.3v-5.9c3-2.3 4.9-5.8 4.9-10.3 0-8.5-6.6-14.9-15.8-14.9Z" fill="#f8f3e3"/>
+  <path d="M17.4 25.6c2.3-4.9 8-8 14.6-8s12.3 3.1 14.6 8c-2.7 2.5-7.8 4-14.6 4s-11.9-1.5-14.6-4Z" fill="#8b5cf6"/>
+  <path d="M17.4 25.6c2.3-4.9 8-8 14.6-8s12.3 3.1 14.6 8" fill="none" stroke="#c4b5fd" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M46.4 23.6c2.8.9 4.7 3.1 5.3 6-2.3.4-4.3-.4-6-2l.7-4Z" fill="#7c3aed"/>
+  <ellipse cx="25" cy="34.6" rx="3.9" ry="4.4" fill="#170e2e"/>
+  <ellipse cx="39" cy="34.6" rx="3.9" ry="4.4" fill="#170e2e"/>
+  <circle cx="26.2" cy="33.2" r="1.15" fill="#c084fc"/>
+  <circle cx="40.2" cy="33.2" r="1.15" fill="#c084fc"/>
+  <path d="M32 38.4 29.7 41.6h4.6L32 38.4Z" fill="#170e2e"/>
+  <path d="M26.8 45.2v2.4M32 45.2v2.4M37.2 45.2v2.4" stroke="#170e2e" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
